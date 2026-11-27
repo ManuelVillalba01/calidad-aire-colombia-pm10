@@ -8,7 +8,7 @@ Para el estudio se empleó el conjunto de datos público **Calidad del Aire en C
 
 ## Enlace al dashboard publicado
 
-* **Aplicación en Streamlit Community Cloud:** [URL pública de Streamlit]
+* **Aplicación en Streamlit Community Cloud:** https://calidad-aire-colombia-pm10-ew2ueycaumazsmzzsqhfqw.streamlit.app/
 
 ## Vista previa del dashboard
 
