@@ -43,7 +43,7 @@ Ejemplo de exploración focalizada al seleccionar el departamento del **Atlánti
 ## Instrucciones de instalación y ejecución local
 
 1. **Clonar el repositorio:**
-   `git clone [URL-REPOSITORIO-GITHUB]` y luego `cd [NOMBRE-DE-LA-CARPETA-DEL-REPOSITORIO]`.
+   `git clone https://github.com/ManuelVillalba01/calidad-aire-colombia-pm10.git` y luego `cd calidad-aire-colombia-pm10`.
 
 2. **(Opcional) Crear y activar un entorno virtual:**
    Ejecuta `python -m venv venv` y actívalo con `venv\Scripts\activate` (en Windows) o `source venv/bin/activate` (en Linux/macOS).
